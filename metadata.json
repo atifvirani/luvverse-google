@@ -1,0 +1,8 @@
+
+{
+  "name": "LuvVerse – Where Love Speaks in Every Word",
+  "description": "A highly immersive romantic web application where users can chat with an emotionally intelligent AI partner, write and receive animated love letters, and save cherished memories in a personalized gallery. Experience a poetic, dreamlike interface with soft transitions and glowing effects.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
